@@ -1,0 +1,89 @@
+trx_id;pelanggan_id;nama;email;kota;tanggal;total;status
+1077;9;Indah Sari;indah@email.com;Jakarta;"Jul 25, 2024";33389.0;completed
+1001;4;Dedi Kurniawan;dedi.k@email.com;jakarta;"Jun 1, 2024";37245.0;cancelled
+1027;15;Oki Setiawan;oki@email.com;Semarang;2024-06-28;;completed
+1023;8;Hadi Susanto;hadi@email.com;Yogyakarta;2024-07-08;217662.0;completed
+1013;13;Maya Anggraeni;;Denpasar;12/07/2024;74866.0;completed
+1068;14;Nanda Pratama;nanda@email.com;Makassar;2024-07-11;45789.0;cancelled
+1011;7;Gita Permata;;BANDUNG;"Jul 19, 2024";;completed
+1019;11;Kartika Dewi;kartika@email.com;Malang;2024-06-16;792661.0;completed
+1005;4;Dedi Kurniawan;dedi.k@email.com;jakarta;"Jul 12, 2024";55186.0;pending
+1069;13;Maya Anggraeni;;Denpasar;2024-06-16;;cancelled
+1020;2;Ani Wijaya;ani.wijaya@email.com;Bandung;2024-07-08;197198.0;completed
+1066;8;Hadi Susanto;hadi@email.com;Yogyakarta;2024-07-09;435858.0;cancelled
+1054;17;Rizky Aditya;rizky@email.com;Jakarta;26/07/2024;632119.0;cancelled
+1063;18;Sinta Maharani;;Surabaya;2024-07-08;633789.0;pending
+1059;6;Fajar Rahman;fajar@email.com;Semarang;2024-07-22;39189.0;completed
+1065;9;Indah Sari;indah@email.com;Jakarta;25/07/2024;;completed
+1034;2;Ani Wijaya;ani.wijaya@email.com;Bandung;2024-07-19;50143.0;completed
+1080;2;Ani Wijaya;ani.wijaya@email.com;Bandung;2024-06-12;58076.0;pending
+1056;13;Maya Anggraeni;;Denpasar;"Jun 23, 2024";;completed
+1074;14;Nanda Pratama;nanda@email.com;Makassar;2024-07-09;326043.0;completed
+1012;9;Indah Sari;indah@email.com;Jakarta;05/07/2024;;cancelled
+1031;16;Putri Handayani;putri.h@email.com;Bandung;16/07/2024;68233.0;pending
+1041;18;Sinta Maharani;;Surabaya;"Jun 5, 2024";471440.0;cancelled
+1029;9;Indah Sari;indah@email.com;Jakarta;15/07/2024;68724.0;completed
+1010;11;Kartika Dewi;kartika@email.com;Malang;2024-06-27;457727.0;completed
+1067;3;Citra Lestari;citra@email.com;Surabaya;05/06/2024;36563.0;pending
+1006;3;Citra Lestari;citra@email.com;Surabaya;"Jun 18, 2024";223704.0;completed
+1040;18;Sinta Maharani;;Surabaya;2024-07-10;71947.0;completed
+1032;9;Indah Sari;indah@email.com;Jakarta;2024-07-26;;completed
+1036;20;Umi Kalsum;umi@email.com;Yogyakarta;2024-07-02;561391.0;completed
+1046;7;Gita Permata;;BANDUNG;22/07/2024;;cancelled
+1045;5;Eka Putri;eka.putri@email.com;Medan;"Jun 2, 2024";43233.0;completed
+1017;1;Budi Santoso;budi@email.com;Jakarta;"Jun 24, 2024";73594.0;completed
+1043;5;Eka Putri;eka.putri@email.com;Medan;"Jun 21, 2024";33079.0;completed
+1035;3;Citra Lestari;;Surabaya;2024-07-20;147041.0;cancelled
+1008;9;Indah Sari;indah@email.com;Jakarta;"Jul 15, 2024";33133.0;cancelled
+1050;10;Joko Prasetyo;;surabaya;27/07/2024;499233.0;completed
+1062;1;Budi Santoso;budi@email.com;Jakarta;2024-07-25;;completed
+1020;2;Ani Wijaya;ani.wijaya@email.com;Bandung;2024-07-08;197198.0;completed
+1073;9;Indah Sari;indah@email.com;Jakarta;"Jul 13, 2024";;completed
+1026;16;Putri Handayani;putri.h@email.com;Bandung;2024-06-26;;pending
+1048;11;Kartika Dewi;kartika@email.com;Malang;2024-06-26;705375.0;completed
+1014;5;Eka Putri;eka.putri@email.com;Medan;21/06/2024;;cancelled
+1025;8;Hadi Susanto;hadi@email.com;Yogyakarta;2024-07-09;;completed
+1004;14;Nanda Pratama;nanda@email.com;Makassar;"Jun 11, 2024";32774.0;pending
+1018;10;Joko Prasetyo;;surabaya;27/07/2024;32642.0;cancelled
+1039;8;Hadi Susanto;hadi@email.com;Yogyakarta;"Jun 12, 2024";32887.0;completed
+1009;6;Fajar Rahman;fajar@email.com;Semarang;18/07/2024;175891.0;completed
+1070;18;Sinta Maharani;;Surabaya;26/07/2024;;completed
+1007;3;Citra Lestari;citra@email.com;Surabaya;02/07/2024;63653.0;pending
+1057;6;Fajar Rahman;fajar@email.com;Semarang;"Jun 20, 2024";266745.0;pending
+1037;11;Kartika Dewi;kartika@email.com;Malang;"Jun 8, 2024";449999.0;completed
+1079;7;Gita Permata;;BANDUNG;03/07/2024;30095.0;cancelled
+1023;8;Hadi Susanto;hadi@email.com;Yogyakarta;2024-07-08;217662.0;completed
+1055;11;Kartika Dewi;kartika@email.com;Malang;2024-07-22;;completed
+1044;3;Citra Lestari;citra@email.com;Surabaya;23/06/2024;;pending
+1051;9;Indah Sari;indah@email.com;Jakarta;2024-06-12;58976.0;completed
+1047;5;Eka Putri;eka.putri@email.com;Medan;08/06/2024;73810.0;completed
+1078;10;Joko Prasetyo;;surabaya;2024-06-04;;pending
+1016;18;Sinta Maharani;;Surabaya;"Jun 25, 2024";;pending
+1071;13;Maya Anggraeni;;Denpasar;24/06/2024;67025.0;pending
+1028;11;Kartika Dewi;kartika@email.com;Malang;2024-07-26;;completed
+1042;16;Putri Handayani;putri.h@email.com;Bandung;2024-06-09;29615.0;completed
+1063;18;Sinta Maharani;;Surabaya;2024-07-08;633789.0;pending
+1059;6;Fajar Rahman;fajar@email.com;Semarang;2024-07-22;39189.0;completed
+1049;4;Dedi Kurniawan;dedi.k@email.com;jakarta;2024-06-13;;completed
+1078;10;Joko Prasetyo;;surabaya;2024-06-04;;pending
+1058;19;Taufik Hidayat;taufik@email.com;Medan;"Jul 20, 2024";;completed
+1033;7;Gita Permata;;BANDUNG;10/07/2024;571098.0;completed
+1047;5;Eka Putri;eka.putri@email.com;Medan;08/06/2024;73810.0;completed
+1060;10;Joko Prasetyo;;surabaya;08/07/2024;32368.0;pending
+1064;20;Umi Kalsum;umi@email.com;Yogyakarta;2024-06-27;;pending
+1076;5;Eka Putri;eka.putri@email.com;Medan;08/06/2024;;completed
+1038;1;Budi Santoso;budi@email.com;Jakarta;2024-07-15;432600.0;completed
+1030;18;Sinta Maharani;;Surabaya;2024-06-27;285273.0;pending
+1002;14;Nanda Pratama;nanda@email.com;Makassar;2024-06-02;;completed
+1053;20;Umi Kalsum;umi@email.com;Yogyakarta;2024-07-17;;completed
+1022;7;Gita Permata;;BANDUNG;"Jun 23, 2024";;completed
+1003;18;Sinta Maharani;;Surabaya;14/07/2024;155638.0;completed
+1024;3;Citra Lestari;citra@email.com;Surabaya;2024-06-23;36447.0;cancelled
+1014;5;Eka Putri;eka.putri@email.com;Medan;21/06/2024;;cancelled
+1075;3;Citra Lestari;citra@email.com;Surabaya;2024-06-25;62712.0;cancelled
+1056;13;Maya Anggraeni;;Denpasar;"Jun 23, 2024";;completed
+1021;16;Putri Handayani;;Bandung;18/06/2024;274487.0;cancelled
+1061;14;Nanda Pratama;nanda@email.com;Makassar;21/07/2024;176796.0;completed
+1072;19;Taufik Hidayat;taufik@email.com;Medan;2024-06-19;185723.0;completed
+1015;15;Oki Setiawan;oki@email.com;Semarang;"Jun 17, 2024";73554.0;completed
+1052;9;Indah Sari;indah@email.com;Jakarta;"Jun 6, 2024";472844.0;pending
